@@ -1,8 +1,10 @@
 class Gik < Formula
   desc "Open a git repository in GitKraken, SourceGit or lazygit"
   homepage "https://github.com/igorlino/gik"
-  version "0.1.0"
   license "MIT"
+
+  depends_on "fzf"
+  depends_on "zoxide"
 
   on_macos do
     on_arm do
@@ -25,9 +27,6 @@ class Gik < Formula
       sha256 "857a83e10ddc2f8c60d5c5b9b292f4e5074b779eab4d4763fb079c6002ad66be"
     end
   end
-
-  depends_on "fzf"
-  depends_on "zoxide"
 
   def install
     bin.install "gik"
