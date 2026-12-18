@@ -8,23 +8,23 @@ class Gik < Formula
 
   on_macos do
     on_arm do
-      url "https://github.com/igorlino/gik/releases/download/v0.1.1/gik-0.1.1-darwin-arm64.tar.gz"
-      sha256 "b20f8e445dfa3d031335351a5f1aac4e37845adf145204880c93a236c436fa2c"
+      url "https://github.com/igorlino/gik/releases/download/v0.1.2/gik-0.1.2-darwin-arm64.tar.gz"
+      sha256 "e87449a249cec510b3f4af6013cd6cf8100753922b72bb95a43f3bf47a95222f"
     end
     on_intel do
-      url "https://github.com/igorlino/gik/releases/download/v0.1.1/gik-0.1.1-darwin-amd64.tar.gz"
-      sha256 "36e653d8dfb7aa784068fc64b093c9a7e8b6308ca01276e366a85058868745c2"
+      url "https://github.com/igorlino/gik/releases/download/v0.1.2/gik-0.1.2-darwin-amd64.tar.gz"
+      sha256 "458390c7b2f5406484beabc00063204a324730499d380ee0792c531f686d5811"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/igorlino/gik/releases/download/v0.1.1/gik-0.1.1-linux-arm64.tar.gz"
-      sha256 "16b6e63d7e62aaf0c0d460f7b2c3d890bb528b4e5a123c777ddf275d45072915"
+      url "https://github.com/igorlino/gik/releases/download/v0.1.2/gik-0.1.2-linux-arm64.tar.gz"
+      sha256 "3b9e464e308b183cc6f2078a272fa576d516d10fd255e3a934e0aa6c38fc1445"
     end
     on_intel do
-      url "https://github.com/igorlino/gik/releases/download/v0.1.1/gik-0.1.1-linux-amd64.tar.gz"
-      sha256 "2f547a5ea267d141ad5dec23224116d4b3e2c06b82faf8a7c8a1c05dc4cc1531"
+      url "https://github.com/igorlino/gik/releases/download/v0.1.2/gik-0.1.2-linux-amd64.tar.gz"
+      sha256 "4466a1341181d32c607d1c46e1dbb87d01c66ee2dd5dd61bebf7389d7ef475dd"
     end
   end
 
