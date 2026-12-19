@@ -1,5 +1,5 @@
 class Gik < Formula
-  desc "Open a git repository in GitKraken, SourceGit or lazygit"
+  desc "Open a git repository in your git client: GitKraken, SourceGit or lazygit"
   homepage "https://github.com/igorlino/gik"
   license "MIT"
 
@@ -8,23 +8,23 @@ class Gik < Formula
 
   on_macos do
     on_arm do
-      url "https://github.com/igorlino/gik/releases/download/v0.1.2/gik-0.1.2-darwin-arm64.tar.gz"
-      sha256 "e87449a249cec510b3f4af6013cd6cf8100753922b72bb95a43f3bf47a95222f"
+      url "https://github.com/igorlino/gik/releases/download/v0.1.3/gik-0.1.3-darwin-arm64.tar.gz"
+      sha256 "5937c92429d42984783e311f91be366320197aa5471620fd6e10068bc4bec132"
     end
     on_intel do
-      url "https://github.com/igorlino/gik/releases/download/v0.1.2/gik-0.1.2-darwin-amd64.tar.gz"
-      sha256 "458390c7b2f5406484beabc00063204a324730499d380ee0792c531f686d5811"
+      url "https://github.com/igorlino/gik/releases/download/v0.1.3/gik-0.1.3-darwin-amd64.tar.gz"
+      sha256 "8a8684c755eca0ab64262b6ae9c629fbb70982c07c2da9aeea3ead72a324e2ec"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/igorlino/gik/releases/download/v0.1.2/gik-0.1.2-linux-arm64.tar.gz"
-      sha256 "3b9e464e308b183cc6f2078a272fa576d516d10fd255e3a934e0aa6c38fc1445"
+      url "https://github.com/igorlino/gik/releases/download/v0.1.3/gik-0.1.3-linux-arm64.tar.gz"
+      sha256 "35fe793144b53cd16637fc8bbca670ae34516d33f74ef9d1c994cabf409acd97"
     end
     on_intel do
-      url "https://github.com/igorlino/gik/releases/download/v0.1.2/gik-0.1.2-linux-amd64.tar.gz"
-      sha256 "4466a1341181d32c607d1c46e1dbb87d01c66ee2dd5dd61bebf7389d7ef475dd"
+      url "https://github.com/igorlino/gik/releases/download/v0.1.3/gik-0.1.3-linux-amd64.tar.gz"
+      sha256 "071fb2895eaa8560e257f773606cc08d709766e04a6dc5137fdef189a0184501"
     end
   end
 
