@@ -1,28 +1,28 @@
 class Rigz < Formula
   desc "Sets up and maintains a developer machine on macOS and WSL2"
   homepage "https://github.com/igorlino/rigz"
-  version "0.1.2"
+  version "0.1.3"
   license "MIT"
 
   on_macos do
     on_arm do
-      url "https://github.com/igorlino/rigz/releases/download/v0.1.2/rigz-0.1.2-darwin-arm64.tar.gz"
-      sha256 "5c27e811151a22f9cab7597f023a4dd7d51d81a676c4942f009314b8e3bae909"
+      url "https://github.com/igorlino/rigz/releases/download/v0.1.3/rigz-0.1.3-darwin-arm64.tar.gz"
+      sha256 "e7af8a79afadcb5cbb6359c85fd5619cb5666692bff63ccf204e0e00bbd91fae"
     end
     on_intel do
-      url "https://github.com/igorlino/rigz/releases/download/v0.1.2/rigz-0.1.2-darwin-amd64.tar.gz"
-      sha256 "0888e782e1f971912c7bbb5b83ee8ac41da54a99513ee3efa8221b258a72c007"
+      url "https://github.com/igorlino/rigz/releases/download/v0.1.3/rigz-0.1.3-darwin-amd64.tar.gz"
+      sha256 "1276aae92b995ae2cdfe6b14221d5562dd07b68c1244458382755d0e6932f7e2"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/igorlino/rigz/releases/download/v0.1.2/rigz-0.1.2-linux-arm64.tar.gz"
-      sha256 "107042fdb35695e0baf824bb4c64f84176270deae78526fc85c2fc4dfe5e3452"
+      url "https://github.com/igorlino/rigz/releases/download/v0.1.3/rigz-0.1.3-linux-arm64.tar.gz"
+      sha256 "961117853c3c3ebbe97237f718344e8dbacf314fb5bfce7e8b065eea3c4bad9d"
     end
     on_intel do
-      url "https://github.com/igorlino/rigz/releases/download/v0.1.2/rigz-0.1.2-linux-amd64.tar.gz"
-      sha256 "b2f4a46082fa973829d4e10247a9bd30b5f9905e24a4095e81a11f70ef21b487"
+      url "https://github.com/igorlino/rigz/releases/download/v0.1.3/rigz-0.1.3-linux-amd64.tar.gz"
+      sha256 "519fa5447329d9c199803e5539a855050a04e68b62b112f8a6a59c06d84ce16b"
     end
   end
 
