@@ -1,28 +1,28 @@
 class Justz < Formula
   desc "Help, checks and shims for just"
   homepage "https://github.com/igorlino/justz"
-  version "0.15.0"
+  version "0.15.1"
   license "MIT"
 
   on_macos do
     on_arm do
-      url "https://github.com/igorlino/justz/releases/download/v0.15.0/justz-0.15.0-darwin-arm64.tar.gz"
-      sha256 "092fe51f63a33ff6055c1dda8b8d5ab5eaed4980184d8cf5b2b9949944ec5a7b"
+      url "https://github.com/igorlino/justz/releases/download/v0.15.1/justz-0.15.1-darwin-arm64.tar.gz"
+      sha256 "9121e5141d5b4f2594c9180919cc55d8c7ed0f0a315479e2a99c284c5b149760"
     end
     on_intel do
-      url "https://github.com/igorlino/justz/releases/download/v0.15.0/justz-0.15.0-darwin-amd64.tar.gz"
-      sha256 "ab09aee19153583d93288471c9d60b4fe9950c5a38bde427484461fdb1a1e2ea"
+      url "https://github.com/igorlino/justz/releases/download/v0.15.1/justz-0.15.1-darwin-amd64.tar.gz"
+      sha256 "2bbbe0e603cf18b8a2547083a3b7bfe7e86a015fbaa980bd67174375d6c701ab"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/igorlino/justz/releases/download/v0.15.0/justz-0.15.0-linux-arm64.tar.gz"
-      sha256 "a05c6f3113f0e223adb76fefbcc7d795461ce0201ec6917d2d72f2ed00ced6cd"
+      url "https://github.com/igorlino/justz/releases/download/v0.15.1/justz-0.15.1-linux-arm64.tar.gz"
+      sha256 "45551f2ca77f3c979a56227dbebf9ce45ba93c0ba771453fcb6a068857170382"
     end
     on_intel do
-      url "https://github.com/igorlino/justz/releases/download/v0.15.0/justz-0.15.0-linux-amd64.tar.gz"
-      sha256 "5e504ae6de7b1c88a6fd66f00ac927862c4644c64a2962c1b04857bf4ec4ae68"
+      url "https://github.com/igorlino/justz/releases/download/v0.15.1/justz-0.15.1-linux-amd64.tar.gz"
+      sha256 "0d8790c246e88bd7877c960c2145f003520d135689e2039853288ec794bca261"
     end
   end
 
